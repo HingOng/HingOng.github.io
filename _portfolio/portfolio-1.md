@@ -10,7 +10,7 @@ Zonal temporal dispersion relations of the equatorially confined wave solutions 
 
 NCTs represent components of [Coriolis force](https://en.wikipedia.org/wiki/Coriolis_force#E%C3%B6tv%C3%B6s_effect) that turn eastward motion upward and upward motion westward, and vice versa.
 
-NCTs, long neglected in global atmospheric models, significantly influence tropical circulation. Over the past seven years, I have uncovered several dynamic pathways through which NCTs alter the tropical circulation. I am leading a cross-institutional project to incorporate NCTs into [CESM3](https://www.cesm.ucar.edu/) and [E3SM](https://docs.e3sm.org/) using two nonhydrostatic dynamical cores, Spectral Element and MPAS [(Skamarock, Ong, and Klemp, 2021)](https://doi.org/10.1175/MWR-D-20-0286.1). Our results suggest that omitting NCTs can be a contributor to the long-standing double intertropical convergence zone (ITCZ) bias in models.
+NCTs, long neglected in global atmospheric models, significantly influence tropical circulation. Over the past years, I have uncovered several dynamic pathways through which NCTs alter the tropical circulation. I am leading a cross-institutional project to incorporate NCTs into [CESM3](https://www.cesm.ucar.edu/) and [E3SM](https://docs.e3sm.org/) using two nonhydrostatic dynamical cores, Spectral Element and MPAS [(Skamarock, Ong, and Klemp, 2021)](https://doi.org/10.1175/MWR-D-20-0286.1). Our results suggest that omitting NCTs can be a contributor to the long-standing double intertropical convergence zone (ITCZ) bias in models.
 
 <img src='/images/NCT_hierarchy_Ong.png'>
 
