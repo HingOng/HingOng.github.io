@@ -26,5 +26,5 @@ Climate and Global Change Postdoctoral Fellowship, NOAA (2020-2022) (Declined)
 Government Scholarship to Study Abroad, Ministry of Education, Taiwan (2019-2020)
 
 
-[Full CV](https://hingong.github.io/files/HingOngCV_public.pdf)
+[Full CV](https://hingong.github.io/files/HingOngCV.pdf)
 ====
